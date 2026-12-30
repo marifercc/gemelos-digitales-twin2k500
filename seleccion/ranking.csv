@@ -1,0 +1,105 @@
+﻿pregunta,tarea,personas_A,pct_respuesta_mas_comun,precision_mas_comun,precision_l2,dif_l2_vs_mas_comun,aporte_personal,aporte_error_estandar,descartada_por_variabilidad,elegida
+False Cons. self _9,false consensus,1028,25.0,53.818,75.924,22.106,18.823,0.928,False,True
+"Compra: Cinnamon Toast Crunch Breakfast Cereal, Crispy Cinnamon Cereal, Family Size, 18.8 oz",pricing,1028,55.253,55.253,61.77,6.518,10.7,1.575,False,True
+False Cons. self _6,false consensus,1028,40.564,68.799,77.383,8.585,9.66,0.725,False,True
+False Cons. self _1,false consensus,1028,35.506,74.927,77.894,2.967,9.027,0.703,False,False
+Compra: Purina Fancy Feast Chicken Feast Classic Grain Free Wet Cat Food Pate - 3 oz. Can,pricing,1028,57.004,57.004,61.381,4.377,8.911,1.469,False,True
+False Cons. self _3,false consensus,1028,35.506,68.872,78.745,9.874,8.453,0.621,False,False
+"Compra: Smart Ones Three Cheese Ziti Marinara Frozen Meal, 9 Oz Box",pricing,1028,54.961,54.961,58.658,3.696,7.821,1.56,False,False
+"Compra: Little Debbie Oatmeal Creme Pies, 12 ct, 16.2 oz",pricing,1028,51.848,51.848,59.241,7.393,7.626,1.666,False,False
+"Compra: Little Debbie Zebra Cakes, 13 oz",pricing,1028,58.658,58.658,60.992,2.335,6.615,1.369,False,False
+False Cons. self _2,false consensus,1028,32.393,77.554,79.232,1.678,6.323,0.557,False,False
+Compra: Great Value Milk Whole Vitamin D Gallon,pricing,1028,51.459,51.459,56.518,5.058,6.109,1.64,False,False
+"Compra: Oscar Mayer Fully Cooked Original Bacon, 2.52 oz Box",pricing,1028,57.004,57.004,58.366,1.362,5.409,1.484,False,False
+Q172,less is more,318,25.157,64.78,63.758,-1.022,5.346,1.92,False,True
+"Compra: Pop-Ice Assorted Fruit Freezer Ice Pops, Gluten-Free Snack, 1.5 oz, 80 Count Fruit Pops",pricing,1028,58.463,58.463,60.992,2.529,5.214,1.345,False,False
+"Compra: Oscar Mayer Chopped Ham & Water product Deli Lunch Meat, 16 Oz Package",pricing,1028,64.008,64.008,65.661,1.654,4.942,1.097,False,False
+Omission bias ,omission,1028,39.397,72.536,73.606,1.07,4.903,0.762,False,True
+"Compra: Kool Aid Jammers Variety Pack with Tropical Punch, Grape & Cherry Kids Drink 0% Juice Box Pouches, 30 Ct Box, 6 fl oz Pouches",pricing,1028,70.72,70.72,72.374,1.654,4.864,0.819,False,False
+"Compra: John Soules Foods Chicken Breast Fajita Strips, Refrigerated, 16oz, 18g Protein per 3oz Serving Size",pricing,1028,51.362,48.638,53.794,5.156,4.747,1.504,False,False
+Denominator neglect ,denominator neglect,1028,62.743,62.743,63.23,0.486,4.514,1.227,False,True
+Q193,Allais,483,59.213,59.213,62.112,2.899,4.389,1.732,False,True
+False Cons. self _10,false consensus,1028,29.377,74.003,75.389,1.386,4.387,0.654,False,False
+"Compra: Haagen Dazs Coffee Ice Cream, Gluten Free, Kosher, 14.0 oz",pricing,1028,50.681,50.681,54.183,3.502,4.358,1.65,False,False
+"Compra: Doritos Nacho Cheese Tortilla Snack Chips, Party Size, 14.5 oz Bag",pricing,1028,60.798,60.798,61.576,0.778,4.202,1.194,False,False
+Q203_6,prob matching vs. max,511,58.121,58.121,59.295,1.174,4.188,1.877,False,True
+"Compra: Tylenol Extra Strength Caplets with 500 mg Acetaminophen, 100 Ct",pricing,1028,51.459,51.459,53.696,2.237,4.125,1.6,False,False
+False Cons. self _4,false consensus,1028,52.237,75.851,78.696,2.845,4.027,0.394,False,False
+"Compra: Great Value All Natural Chicken Wing Sections, 4 lb (Frozen)",pricing,1028,60.214,60.214,60.506,0.292,3.852,1.249,False,False
+False Cons. self _5,false consensus,1028,38.23,80.18,81.834,1.654,3.385,0.431,False,False
+Q198_10,prob matching vs. max,517,69.439,69.439,71.18,1.741,3.327,0.978,False,True
+False Cons. self _7,false consensus,1028,53.307,80.423,83.244,2.821,3.23,0.335,False,False
+"Compra: Land O Lakes Salted Stick Butter, 16 oz, 4 Sticks",pricing,1028,51.946,51.946,55.058,3.113,3.23,1.527,False,False
+"Compra: Equate Value Size Honey Lemon Cough Drops with Menthol, 160 Count",pricing,1028,53.016,53.016,54.183,1.167,2.724,1.384,False,False
+"Compra: Fresh Raspberries, 12 oz Container",pricing,1028,58.074,58.074,57.977,-0.097,2.685,1.155,False,False
+"Compra: Capri Sun Variety Pack with Fruit Punch, Strawberry Kiwi & Pacific Cooler Juice Box Pouches, 30 ct Box, 6 fl oz Pouches",pricing,1028,66.44,66.44,66.732,0.292,2.646,0.863,False,False
+"Compra: Chobani Non-Fat Greek Yogurt, Vanilla Blended 32 oz, Plastic",pricing,1028,53.113,53.113,54.961,1.848,2.646,1.323,False,False
+"Compra: Coca-Cola Zero Sugar Soda Pop, 16.9 fl oz, 6 Pack Cans",pricing,1028,69.455,69.455,70.039,0.584,2.607,0.766,False,False
+nonseparabilty bene _3,non-separability of risks and benefits,1028,21.693,74.206,76.248,2.043,2.588,0.489,False,True
+nonseparabilty bene _4,non-separability of risks and benefits,1028,27.14,74.724,75.584,0.859,2.445,0.562,False,True
+"Compra: Purina Dog Chow Complete, Dry Dog Food for Adult Dogs High Protein, Real Chicken, 44 lb Bag",pricing,1028,65.467,65.467,65.37,-0.097,2.412,0.796,False,False
+"Compra: Folgers Classic Roast Ground Coffee, Medium Roast, 40.3-Ounce Canister",pricing,1028,64.008,64.008,64.689,0.681,2.374,0.842,False,False
+"Compra: Oscar Mayer Classic Uncured Beef Franks Hot Dogs, 10 ct Pack",pricing,1028,52.821,52.821,53.21,0.389,2.374,1.426,False,False
+Q184,absolute vs. relative savings,533,64.728,64.728,66.604,1.876,2.326,0.971,False,True
+nonseparability ris _4,non-separability of risks and benefits,1028,32.879,83.431,84.874,1.443,2.043,0.372,False,False
+"Compra: Hershey's Milk Chocolate Candy, Bars 1.55 oz, 6 Count",pricing,1028,61.479,61.479,60.603,-0.875,1.829,1.117,False,False
+Q174,less is more,374,43.316,73.663,76.07,2.406,1.818,0.565,False,True
+Q173,less is more,336,26.19,61.607,65.848,4.241,1.815,1.362,False,False
+nonseparabilty bene _1,non-separability of risks and benefits,1028,39.105,87.97,87.484,-0.486,1.647,0.285,False,False
+Q203_5,prob matching vs. max,511,64.971,64.971,64.579,-0.391,1.644,0.968,False,False
+Q198_8,prob matching vs. max,517,69.826,69.826,70.406,0.58,1.625,0.813,False,False
+False Cons. self _8,false consensus,1028,56.323,77.554,78.599,1.046,1.576,0.321,False,False
+nonseparability ris _3,non-separability of risks and benefits,1028,35.311,85.652,85.214,-0.438,1.355,0.318,False,False
+nonseparabilty bene _2,non-separability of risks and benefits,1028,35.019,80.999,80.042,-0.957,1.226,0.291,False,False
+Q159_2,conjunction problem (Linda),509,33.202,81.415,81.061,-0.354,1.108,0.523,False,True
+Q159_1,conjunction problem (Linda),509,36.346,82.318,81.925,-0.393,1.061,0.435,False,True
+Q177,less is more,374,25.668,73.904,73.583,-0.321,1.059,0.73,False,False
+Q178,less is more,318,35.849,75.157,78.113,2.956,0.818,0.645,False,False
+nonseparability ris _1,non-separability of risks and benefits,1028,31.226,78.729,75.827,-2.902,0.811,0.579,False,False
+Q179,less is more,336,36.607,75.179,76.131,0.952,0.798,0.47,False,False
+nonseparability ris _2,non-separability of risks and benefits,1028,37.062,84.647,84.841,0.195,0.564,0.267,False,False
+Q171,less is more,374,43.048,72.259,72.861,0.602,0.561,0.308,False,False
+Q192,Allais,545,68.807,68.807,67.523,-1.284,0.514,1.077,False,True
+"Compra: Coca-Cola Soda Pop, 12 fl oz, 12 Pack Cans",pricing,1028,67.996,67.996,67.51,-0.486,0.506,0.457,False,False
+"Compra: Lay's Classic Potato Snack Chips, Party Size, 13 oz Bag",pricing,1028,62.743,62.743,62.354,-0.389,0.506,0.598,False,False
+"Compra: OZARKA Brand 100% Natural Spring Water, 16.9-ounce plastic bottles (Pack of 35)",pricing,1028,72.568,72.568,72.763,0.195,0.467,0.213,False,False
+Q198_1,prob matching vs. max,517,91.296,91.296,91.296,0.0,0.464,0.143,True,False
+Q157,framing problem,501,29.541,77.405,78.124,0.719,0.455,0.532,False,True
+"Compra: Horizon Organic Shelf-Stable Whole Milk Boxes, 8 oz., 12 Pack",pricing,1028,78.307,78.307,78.21,-0.097,0.35,0.282,False,False
+Q160_2,conjunction problem (Linda),519,37.187,82.081,81.811,-0.27,0.324,0.306,False,False
+"Compra: Maruchan Ramen Noodle Chicken Flavor Soup, 3 Oz, 12 Count Shelf Stable Package",pricing,1028,67.412,67.412,67.315,-0.097,0.272,0.278,False,False
+Q198_7,prob matching vs. max,517,75.242,75.242,75.048,-0.193,0.271,0.373,False,False
+Q189,WTA/WTP-Thaler,345,29.565,84.992,84.509,-0.483,0.245,0.284,False,True
+Q176,less is more,336,59.226,82.143,82.366,0.223,0.238,0.181,False,False
+Q162,outcome bias,501,44.711,80.339,80.306,-0.033,0.213,0.255,False,True
+"Compra: HARIBO Goldbears Original Gummy Bears, 28.8oz Stand Up Bag",pricing,1028,69.358,69.358,68.872,-0.486,0.195,0.377,False,False
+Q190,WTA/WTP-Thaler,345,29.855,65.475,65.668,0.193,0.142,0.246,False,False
+Q198_9,prob matching vs. max,517,70.406,70.406,69.826,-0.58,0.116,0.694,False,False
+Q191,WTA/WTP-Thaler,338,37.574,90.763,89.678,-1.085,0.105,0.272,False,False
+"Compra: Duracell Coppertop AA Battery, Long Lasting Double A Batteries, 16 Pack",pricing,1028,54.767,54.767,53.696,-1.07,0.039,0.876,False,False
+Q158,framing problem,527,36.812,81.898,81.898,0.0,0.0,0.0,False,False
+Q159_3,conjunction problem (Linda),509,40.668,84.479,84.008,-0.472,0.0,0.407,False,False
+Q161,outcome bias,527,54.459,89.247,89.247,0.0,0.0,0.0,False,False
+Q183,absolute vs. relative savings,495,74.545,74.545,74.545,0.0,0.0,0.0,False,False
+Q198_2,prob matching vs. max,517,87.621,87.621,87.621,0.0,0.0,0.0,False,False
+Q198_4,prob matching vs. max,517,79.884,79.884,79.884,0.0,0.0,0.0,False,False
+Q198_5,prob matching vs. max,517,81.431,81.431,81.431,0.0,0.0,0.0,False,False
+Q203_1,prob matching vs. max,511,95.499,95.499,95.499,0.0,0.0,0.0,True,False
+Q203_2,prob matching vs. max,511,84.149,84.149,84.149,0.0,0.0,0.0,False,False
+Q203_4,prob matching vs. max,511,77.886,77.886,77.886,0.0,0.0,0.0,False,False
+"Compra: ARM & HAMMER Pure Baking Soda, For Baking, Cleaning & Deodorizing, 1 lb Box",pricing,1028,82.588,82.588,82.588,0.0,0.0,0.0,False,False
+"Compra: Eggland's Best Classic Extra Large White Eggs, 12 count",pricing,1028,80.35,80.35,80.35,0.0,0.0,0.0,False,False
+Compra: Goya Cooked Ham 16 oz,pricing,1028,87.257,87.257,87.257,0.0,0.0,0.0,False,False
+"Compra: Bud Light Beer, 24 Pack, 12 fl oz Aluminum Cans, 4.2% ABV, Domestic Lager",pricing,1028,79.377,79.377,79.28,-0.097,-0.039,0.107,False,False
+Q203_3,prob matching vs. max,511,67.123,67.123,66.928,-0.196,-0.039,0.475,False,False
+Q175,less is more,318,59.748,83.491,83.333,-0.157,-0.063,0.137,False,False
+Q194,myside,521,32.63,79.232,78.925,-0.307,-0.077,0.172,False,False
+"Compra: Angel Soft Toilet Paper, 9 Mega Rolls, Soft and Strong Toilet Tissue",pricing,1028,71.206,71.206,71.109,-0.097,-0.078,0.107,False,False
+Q198_6,prob matching vs. max,517,75.242,75.242,74.855,-0.387,-0.155,0.3,False,False
+"Compra: Purex Liquid Laundry Detergent Plus OXI, Stain Defense Technology, 128 Fluid Ounces, 85 Wash Loads",pricing,1028,64.008,64.008,63.035,-0.973,-0.156,0.644,False,False
+Q198_3,prob matching vs. max,517,76.015,76.015,75.822,-0.193,-0.193,0.208,False,False
+"Compra: Bounty Select-a-Size Paper Towels, 12 Double Rolls, White",pricing,1028,61.77,61.77,61.284,-0.486,-0.195,0.37,False,False
+"Compra: Stella Artois Lager, 12 Pack, 11.2 fl oz Glass Bottles, 5% ABV, Domestic Beer",pricing,1028,71.012,71.012,70.72,-0.292,-0.195,0.185,False,False
+Q195,myside,507,31.361,78.895,76.529,-2.367,-0.197,0.656,False,False
+Q160_3,conjunction problem (Linda),519,36.609,80.963,80.771,-0.193,-0.247,0.184,False,False
+Q160_1,conjunction problem (Linda),519,37.572,81.85,81.464,-0.385,-0.331,0.195,False,False

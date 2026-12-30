@@ -1,0 +1,12 @@
+﻿metodo,personas,precision,ic95_bajo,ic95_alto,b_menos_metodo,dif_bajo,dif_alto,b_supera
+Test-retest (ola 4),200,79.979,78.554,81.399,-10.419,-12.317,-8.499,no
+Regresión L2 de menor error esperado (1857 personas),200,71.171,69.664,72.831,-1.611,-3.053,-0.158,no
+"Regresión L2 (1857 personas, sin las de prueba)",200,70.32,68.683,72.031,-0.76,-2.242,0.716,no concluyente
+"Regresión L2 (5 pliegues, como en el piloto)",200,70.282,68.687,72.024,-0.722,-2.172,0.757,no concluyente
+Regresión L2 (las mismas 300 personas del LoRA),200,69.801,68.304,71.364,-0.241,-1.419,0.803,no concluyente
+"b: LoRA, menor error esperado",200,69.56,68.04,71.12,,,,
+"Regresión L2 (300 personas, las 30 variables del LoRA)",200,69.371,67.894,70.96,0.189,-1.167,1.489,no concluyente
+Mediana por pregunta,200,69.123,67.63,70.688,0.437,-0.716,1.51,no concluyente
+"a: LoRA, más probable",200,68.736,67.151,70.304,0.823,0.286,1.343,sí
+Lo más común,200,67.861,66.344,69.454,1.699,0.529,2.764,sí
+Azar,200,56.135,55.846,56.41,13.424,11.976,14.907,sí

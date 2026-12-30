@@ -1,0 +1,22 @@
+﻿metodo,fase,tipo,elegido_en_calibracion,personas,precision,ic95_bajo,ic95_alto,dif_vs_mas_comun,dif_ic95_bajo,dif_ic95_alto,supera_a_mas_comun
+Test-retest,0,referencia,,1029,81.745,81.326,82.168,7.196,6.703,7.71,sí
+Mediana,0,referencia,,1029,75.688,75.281,76.131,1.139,1.0,1.288,sí
+Más común a igual precio,0,exploratorio,,1029,75.152,74.745,75.596,0.602,0.558,0.645,sí
+"Votación de 6 gemelos, ventaja >=100%",0,exploratorio,,1029,74.795,74.379,75.241,0.245,0.127,0.364,sí
+"Votación de 6 gemelos, ventaja >=83%",0,exploratorio,,1029,74.629,74.219,75.072,0.079,-0.058,0.223,no concluyente
+Más común,0,referencia,,1029,74.55,74.136,75.005,0.0,0.0,0.0,
+Regla A al revés (gemelo si >=40%),0,exploratorio,,1029,74.426,74.029,74.841,-0.124,-0.393,0.129,no concluyente
+"Votación de 6 gemelos, ventaja >=67%",0,exploratorio,,1029,73.995,73.59,74.422,-0.555,-0.832,-0.284,no
+Regla A al revés (gemelo si >=30%),0,exploratorio,,1029,73.941,73.53,74.358,-0.609,-0.926,-0.306,no
+Regla A al revés (gemelo si >=20%),0,exploratorio,,1029,73.769,73.365,74.193,-0.781,-1.119,-0.457,no
+"Votación de 6 gemelos, ventaja >=50%",0,exploratorio,,1029,73.627,73.222,74.059,-0.922,-1.229,-0.627,no
+"Regla A a igual precio, X=20%",0,exploratorio,,1029,72.924,72.501,73.38,-1.626,-1.846,-1.399,no
+"Regla A a igual precio, X=30%",0,exploratorio,,1029,72.654,72.233,73.107,-1.895,-2.151,-1.635,no
+"Votación de 6 gemelos, ventaja >=33%",0,exploratorio,,1029,72.617,72.198,73.021,-1.933,-2.304,-1.562,no
+"Regla A, X=20%",0,regla A,sí,1029,72.486,72.066,72.938,-2.064,-2.281,-1.852,no
+"Votación de 6 gemelos, ventaja >=17%",0,exploratorio,,1029,72.379,71.96,72.783,-2.171,-2.559,-1.797,no
+"Regla A, X=30%",0,regla A,,1029,72.314,71.888,72.754,-2.236,-2.493,-1.985,no
+"Regla A a igual precio, X=40%",0,exploratorio,,1029,72.012,71.591,72.448,-2.538,-2.847,-2.237,no
+"Regla A, X=40%",0,regla A,,1029,71.829,71.402,72.266,-2.721,-3.033,-2.419,no
+Gemelo solo,0,gemelo,,1029,71.705,71.285,72.102,-2.845,-3.247,-2.47,no
+Azar,0,referencia,,1029,59.088,58.972,59.197,-15.461,-15.895,-15.065,no

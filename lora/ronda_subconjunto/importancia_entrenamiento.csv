@@ -1,0 +1,68 @@
+﻿variable,perdida_l2
+partido,0.1138
+GREEN (ola 1),0.1017
+numeracy (ola 2),0.0656
+ideología (liberal),0.049
+raza,0.0446
+región,0.0432
+empleo,0.0373
+edad,0.037
+BES (ola 1),0.031
+ingreso,0.0303
+agreeableness (ola 1),0.0273
+agency (ola 1),0.0245
+lossaversion (ola 2),0.0237
+depression (ola 3),0.0228
+finliteracy (ola 2),0.0214
+deductive_certainty (ola 2),0.0201
+forwardflow (ola 2),0.019
+openness (ola 1),0.0188
+SCC (ola 3),0.0187
+sexo,0.0179
+overplacement (ola 1),0.0134
+communion (ola 1),0.0115
+anxiety (ola 2),0.0109
+estado civil,0.0106
+needforclosure (ola 3),0.0099
+needforcognition (ola 1),0.0097
+HI (ola 2),0.0083
+dictator_sender (ola 3),0.0055
+crt2_score (ola 1),0.0048
+asistencia religiosa,0.0006
+overconfidence (ola 1),-0.0001
+discount (ola 2),-0.0014
+HC (ola 2),-0.0021
+presentbias (ola 2),-0.0022
+conscientiousness (ola 1),-0.0041
+educación,-0.0045
+ultimatum_sender (ola 1),-0.0053
+mentalaccounting (ola 1),-0.0055
+rotsum (ola 1),-0.0056
+CNFU-S (ola 3),-0.0067
+crystallized (ola 1),-0.0096
+actual_total (ola 1),-0.0104
+RFS (ola 3),-0.0107
+trustgame_sender (ola 2),-0.0112
+synonym (ola 1),-0.0145
+antonym (ola 1),-0.0147
+maximization (ola 3),-0.015
+minimalism (ola 1),-0.0152
+VC (ola 2),-0.0163
+ultimatum_accepted (ola 1),-0.0168
+wason (ola 3),-0.0176
+extraversion (ola 1),-0.0184
+MXsum (ola 1),-0.0195
+syllogism_priming (ola 1),-0.0204
+ST-TW (ola 3),-0.0207
+trustgame_receiver (ola 2),-0.0209
+selfmonitor (ola 3),-0.021
+neuroticism (ola 1),-0.0218
+riskaversion (ola 2),-0.0285
+syllogism_merged (ola 1),-0.029
+conscientiousness (ola 2),-0.0297
+tamaño del hogar,-0.0299
+syllogism_test (ola 1),-0.0299
+fluid (ola 1),-0.0313
+VI (ola 2),-0.033
+religión,-0.0404
+socialdesirability (ola 2),-0.041

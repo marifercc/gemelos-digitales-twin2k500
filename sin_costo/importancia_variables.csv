@@ -1,0 +1,68 @@
+﻿variable,peso_medio_l2,perdida_l2,perdida_l2_bajo,perdida_l2_alto,perdida_l2_tarea_principal,perdida_boosting,perdida_boosting_bajo,perdida_boosting_alto,perdida_boosting_tarea_principal
+GREEN (ola 1),0.0296,0.1155,0.0596,0.1683,omission,0.1821,0.0991,0.2653,false consensus
+partido,0.0195,0.1006,0.0376,0.1614,false consensus,0.0721,0.0234,0.1191,omission
+numeracy (ola 2),0.0246,0.0779,0.0021,0.1591,Allais,0.1127,0.0118,0.2132,denominator neglect
+ideología (liberal),0.0292,0.0765,0.0249,0.1238,false consensus,0.2942,0.2275,0.3658,false consensus
+VI (ola 2),0.0192,0.0571,0.0075,0.1063,Allais,0.0818,0.0191,0.1481,Allais
+sexo,0.0265,0.0487,-0.0037,0.1013,Allais,0.0198,-0.0298,0.0666,framing problem
+antonym (ola 1),0.017,0.0452,0.001,0.0901,Allais,0.004,-0.0422,0.0514,WTA/WTP-Thaler
+riskaversion (ola 2),0.0194,0.043,-0.0117,0.1003,Allais,0.066,-0.026,0.1559,omission
+agency (ola 1),0.0238,0.0428,-0.009,0.0918,absolute vs. relative savings,0.0588,-0.021,0.1351,denominator neglect
+BES (ola 1),0.0196,0.0428,-0.0141,0.0968,absolute vs. relative savings,0.0672,-0.0083,0.1441,absolute vs. relative savings
+educación,0.0205,0.042,-0.0108,0.0937,Allais,0.0021,-0.0493,0.0532,Allais
+SCC (ola 3),0.0185,0.0416,0.0004,0.084,absolute vs. relative savings,0.0322,-0.0308,0.0983,denominator neglect
+wason (ola 3),0.0156,0.0367,-0.0094,0.0791,denominator neglect,0.0065,-0.023,0.0375,omission
+HC (ola 2),0.0176,0.035,-0.0025,0.0741,Allais,-0.017,-0.0761,0.0401,myside
+synonym (ola 1),0.0148,0.0346,-0.0108,0.08,Allais,-0.0019,-0.0447,0.0425,framing problem
+conscientiousness (ola 2),0.015,0.0338,0.0019,0.0658,absolute vs. relative savings,-0.0137,-0.0472,0.0168,myside
+ingreso,0.0198,0.0323,-0.0201,0.0864,Allais,0.0558,-0.0046,0.1089,Allais
+dictator_sender (ola 3),0.0187,0.0315,-0.0148,0.0795,Allais,-0.018,-0.0549,0.0193,WTA/WTP-Thaler
+actual_total (ola 1),0.0162,0.0299,-0.0205,0.0802,denominator neglect,0.0478,-0.0237,0.1218,denominator neglect
+estado civil,0.0162,0.0298,-0.0409,0.0966,omission,0.0095,-0.0326,0.0532,framing problem
+tamaño del hogar,0.0248,0.0281,-0.0172,0.0719,pricing,0.0048,-0.043,0.0534,pricing
+overplacement (ola 1),0.0183,0.0279,-0.03,0.0827,denominator neglect,0.0289,-0.0385,0.1006,denominator neglect
+maximization (ola 3),0.0157,0.0272,-0.0174,0.0725,absolute vs. relative savings,0.0142,-0.0474,0.0765,absolute vs. relative savings
+needforclosure (ola 3),0.017,0.0267,-0.016,0.0678,Allais,-0.0442,-0.1026,0.0122,myside
+overconfidence (ola 1),0.0209,0.0254,-0.0109,0.0618,denominator neglect,-0.0097,-0.0695,0.0507,outcome bias
+crt2_score (ola 1),0.0148,0.0251,-0.0216,0.0704,Allais,0.0189,-0.028,0.0672,omission
+forwardflow (ola 2),0.0163,0.0248,-0.0187,0.0675,Allais,0.0247,-0.0663,0.1156,omission
+asistencia religiosa,0.0257,0.0243,-0.0197,0.068,absolute vs. relative savings,0.0175,-0.0279,0.064,denominator neglect
+finliteracy (ola 2),0.0227,0.0242,-0.0393,0.0821,denominator neglect,0.0361,-0.0196,0.0895,denominator neglect
+openness (ola 1),0.0186,0.0239,-0.0234,0.0714,absolute vs. relative savings,0.0646,-0.0058,0.1366,denominator neglect
+selfmonitor (ola 3),0.0232,0.0239,-0.0138,0.0613,omission,0.0067,-0.048,0.0632,absolute vs. relative savings
+raza,0.0222,0.0227,-0.0446,0.0926,Allais,0.0788,0.0319,0.1241,omission
+neuroticism (ola 1),0.0143,0.0219,-0.0174,0.0618,less is more,-0.0457,-0.1016,0.0122,myside
+deductive_certainty (ola 2),0.0177,0.0198,-0.0173,0.0548,Allais,-0.0061,-0.0292,0.0161,omission
+needforcognition (ola 1),0.0164,0.0195,-0.0212,0.0568,absolute vs. relative savings,0.0199,-0.0515,0.0924,denominator neglect
+syllogism_merged (ola 1),0.0171,0.0191,-0.0413,0.075,Allais,-0.0052,-0.0743,0.0679,denominator neglect
+trustgame_sender (ola 2),0.0163,0.0184,-0.0241,0.0606,Allais,-0.022,-0.0732,0.0309,denominator neglect
+ST-TW (ola 3),0.0227,0.0182,-0.0265,0.0652,denominator neglect,0.0185,-0.0434,0.0846,absolute vs. relative savings
+depression (ola 3),0.0146,0.0182,-0.011,0.0469,denominator neglect,0.0146,-0.0419,0.0695,absolute vs. relative savings
+socialdesirability (ola 2),0.0162,0.0176,-0.0316,0.0675,Allais,0.0287,-0.0276,0.0804,outcome bias
+empleo,0.0198,0.016,-0.049,0.0787,omission,0.0364,-0.0136,0.0875,omission
+discount (ola 2),0.0233,0.0158,-0.0266,0.0544,WTA/WTP-Thaler,0.0262,-0.0381,0.0935,WTA/WTP-Thaler
+extraversion (ola 1),0.0147,0.0151,-0.0285,0.0595,denominator neglect,-0.0084,-0.0697,0.0554,Allais
+minimalism (ola 1),0.0182,0.0134,-0.0302,0.0566,omission,0.0325,-0.0379,0.105,absolute vs. relative savings
+rotsum (ola 1),0.0151,0.0133,-0.0257,0.0514,denominator neglect,0.0023,-0.0261,0.0302,Allais
+anxiety (ola 2),0.0236,0.0132,-0.0157,0.0424,absolute vs. relative savings,0.0313,-0.0253,0.0849,pricing
+ultimatum_sender (ola 1),0.0168,0.013,-0.0262,0.0539,denominator neglect,-0.0076,-0.0372,0.0242,outcome bias
+presentbias (ola 2),0.0191,0.0124,-0.0374,0.0597,absolute vs. relative savings,0.0194,-0.0525,0.0923,myside
+RFS (ola 3),0.0196,0.0108,-0.0282,0.0488,absolute vs. relative savings,0.0309,-0.0276,0.0893,less is more
+agreeableness (ola 1),0.021,0.0094,-0.0425,0.0619,absolute vs. relative savings,0.0278,-0.0297,0.087,myside
+crystallized (ola 1),0.0144,0.0094,-0.0275,0.0449,absolute vs. relative savings,-0.0005,-0.0489,0.0494,absolute vs. relative savings
+communion (ola 1),0.0207,0.0092,-0.0229,0.0429,omission,0.0222,-0.0391,0.0828,absolute vs. relative savings
+HI (ola 2),0.02,0.0076,-0.0386,0.0549,less is more,0.0444,-0.0156,0.1023,denominator neglect
+ultimatum_accepted (ola 1),0.0165,0.0076,-0.0294,0.0462,absolute vs. relative savings,-0.0296,-0.0716,0.0105,framing problem
+MXsum (ola 1),0.0174,0.0047,-0.0204,0.0306,omission,-0.0078,-0.0267,0.0101,pricing
+región,0.0157,0.0042,-0.0518,0.0588,denominator neglect,0.0361,-0.0082,0.0807,denominator neglect
+lossaversion (ola 2),0.0201,0.0038,-0.0465,0.0531,Allais,0.0391,-0.0256,0.1058,absolute vs. relative savings
+VC (ola 2),0.0219,0.0036,-0.0366,0.0422,absolute vs. relative savings,-0.0007,-0.0564,0.053,less is more
+fluid (ola 1),0.0151,0.0012,-0.0364,0.0395,denominator neglect,-0.0197,-0.0487,0.0088,denominator neglect
+syllogism_test (ola 1),0.017,-0.0046,-0.0641,0.0519,absolute vs. relative savings,0.0336,-0.0117,0.0835,omission
+syllogism_priming (ola 1),0.0191,-0.006,-0.0521,0.041,Allais,0.0159,-0.0269,0.058,Allais
+conscientiousness (ola 1),0.0164,-0.0079,-0.0603,0.0426,non-separability of risks and benefits,0.0676,-0.008,0.1441,denominator neglect
+religión,0.0187,-0.0094,-0.0826,0.0675,Allais,-0.0041,-0.0565,0.0497,WTA/WTP-Thaler
+edad,0.0229,-0.0098,-0.0652,0.0425,Allais,-0.0132,-0.0712,0.0416,false consensus
+trustgame_receiver (ola 2),0.0142,-0.0133,-0.0552,0.0274,absolute vs. relative savings,-0.0196,-0.0926,0.0549,absolute vs. relative savings
+CNFU-S (ola 3),0.0222,-0.0148,-0.0566,0.0277,absolute vs. relative savings,-0.0182,-0.088,0.0492,anchoring and adjustment
+mentalaccounting (ola 1),0.0167,-0.0222,-0.0688,0.0216,absolute vs. relative savings,-0.0242,-0.0535,0.0054,absolute vs. relative savings

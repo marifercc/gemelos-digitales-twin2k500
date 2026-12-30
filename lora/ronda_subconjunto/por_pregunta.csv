@@ -1,0 +1,11 @@
+﻿pregunta,Test-retest (ola 4),"Regresión L2, 30 variables y precio, menor error (exploratorio)","Regresión L2, 30 variables y precio (exploratorio)","a: LoRA, más probable",Mediana y tasa por precio (exploratorio),"Regresión L2, 30 variables, menor error esperado","b: LoRA, menor error esperado","Regresión L2, 30 variables (META)","Regresión L2, todas las variables",Mediana por pregunta,Lo más común,Azar
+False Cons. self _9,86.62,78.38,76.0,73.88,65.88,78.38,72.12,76.0,77.0,65.88,54.12,57.98
+False Cons. self _3,88.5,81.25,79.0,80.25,74.38,81.25,77.0,79.0,78.12,74.38,66.12,59.22
+"Compra: Little Debbie Oatmeal Creme Pies, 12 ct, 16.2 oz",84.5,68.5,68.5,64.0,62.5,60.0,64.0,60.0,64.5,48.5,48.5,50.0
+False Cons. self _6,88.12,79.5,79.0,77.75,73.0,79.5,75.12,79.0,77.62,73.0,67.75,58.4
+"Compra: John Soules Foods Chicken Breast Fajita Strips, Refrigerated, 16oz, 18g Protein per 3oz Serving Size",79.0,66.5,66.5,54.5,68.5,57.5,54.5,57.5,61.0,54.5,54.5,50.0
+"Compra: Cinnamon Toast Crunch Breakfast Cereal, Crispy Cinnamon Cereal, Family Size, 18.8 oz",87.0,72.0,72.0,66.5,70.0,61.5,66.5,61.5,61.5,51.0,51.0,50.0
+Compra: Great Value Milk Whole Vitamin D Gallon,87.5,71.5,71.5,66.0,76.0,53.5,66.0,53.5,53.5,50.5,50.5,50.0
+Q172,76.07,70.36,67.5,64.29,66.43,70.36,66.43,67.5,64.29,66.43,52.86,59.0
+False Cons. self _4,89.5,81.25,81.75,78.88,72.5,81.25,72.12,81.75,77.25,72.5,72.5,56.15
+"Compra: Haagen Dazs Coffee Ice Cream, Gluten Free, Kosher, 14.0 oz",83.0,64.5,64.5,64.0,62.0,53.5,64.0,53.5,54.5,53.0,53.0,50.0

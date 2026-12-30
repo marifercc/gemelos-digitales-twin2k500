@@ -1,0 +1,10 @@
+﻿metodo,personas,preguntas,precision,ic95_bajo,ic95_alto,b_menos_metodo,dif_bajo,dif_alto,b_supera
+"a: LLM, más probable",200,1,60.5,56.375,64.25,0.0,0.0,0.0,no concluyente
+"b: LLM, menor error esperado",200,1,60.5,56.375,64.25,,,,
+c: lo más común,200,1,54.125,49.0,59.5,6.375,-2.75,15.0,no concluyente
+e: mediana,200,1,65.875,63.372,68.375,-5.375,-8.628,-2.0,no
+d: más común por demografía,200,1,57.0,52.0,62.0,3.5,-3.875,10.5,no concluyente
+f: regresión L2,200,1,75.875,71.622,79.628,-15.375,-21.875,-8.872,no
+f+: regresión óptima y compras con precio,200,1,78.125,75.0,81.25,-17.625,-23.375,-12.25,no
+Test-retest (ola 4),200,1,86.625,83.75,89.375,-26.125,-31.375,-20.875,no
+f solo con demografía (incluye partido e ideología),200,1,75.375,71.125,79.25,-14.875,-21.128,-8.5,no

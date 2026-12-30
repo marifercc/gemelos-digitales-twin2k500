@@ -1,0 +1,6 @@
+Modelo: Qwen/Qwen2.5-3B-Instruct, float16
+104 preguntas candidatas (cada persona ve unas 80), perfil propio y ajeno
+Medido con 10 personas: 17.1 s por persona
+Estimado para 200: 57 min
+No supera 90 minutos: se corren las 104
+Corrida real: 39 min para 200 personas

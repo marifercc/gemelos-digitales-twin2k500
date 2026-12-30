@@ -1,0 +1,6 @@
+﻿metodo,personas,precision,ic95_bajo,ic95_alto,dif_mas_comun,dif_mas_comun_bajo,dif_mas_comun_alto,supera_mas_comun,dif_tasa_precio,dif_tasa_precio_bajo,dif_tasa_precio_alto,supera_tasa_precio
+Siempre lo más común,2057,62.54,62.084,63.038,0.0,0.0,0.0,,-10.887,-11.359,-10.385,no
+Tasa por producto y precio,2057,73.427,72.947,73.855,10.887,10.385,11.359,sí,0.0,0.0,0.0,
+Modelo con producto y precio,2057,73.505,73.025,73.929,10.965,10.456,11.443,sí,0.078,-0.041,0.201,no concluyente
+"Modelo con producto, precio y puntajes",2057,74.595,74.16,75.049,12.055,11.545,12.535,sí,1.168,0.839,1.502,sí
+"Modelo con producto, precio, puntajes e interacciones",2057,74.61,74.166,75.051,12.07,11.541,12.582,sí,1.183,0.835,1.53,sí

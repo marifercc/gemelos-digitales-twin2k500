@@ -1,0 +1,24 @@
+# Datos originales: se descargan con descargar_y_explorar.py
+/datos/*
+!/datos/export/
+/datos/export/*
+!/datos/export/preparar_exportacion.py
+!/datos/export/data_dictionary.md
+
+# Respuestas y predicciones de cada participante: no se redistribuyen
+*.parquet
+
+# Pesos y avances de entrenamiento
+*.safetensors
+*.pt
+lora/**/adapter_config.json
+lora/**/README.md
+registro.txt
+
+# Segunda versión de sin_costo/, casi idéntica
+/sin_costo_regenerado/
+
+# Herramientas locales
+/.github/modernize/
+__pycache__/
+.env

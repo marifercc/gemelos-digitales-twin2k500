@@ -1,0 +1,17 @@
+﻿metodo,personas,precision,ic95_bajo,ic95_alto,dif_mas_comun,dif_mas_comun_bajo,dif_mas_comun_alto,supera_mas_comun,dif_mas_comun_con_precio,dif_mas_comun_con_precio_bajo,dif_mas_comun_con_precio_alto,supera_mas_comun_con_precio,dif_mediana_con_precio,dif_mediana_con_precio_bajo,dif_mediana_con_precio_alto,supera_mediana_con_precio
+Test-retest,2057,81.731,81.427,82.015,7.036,6.688,7.376,sí,6.395,6.045,6.738,sí,5.268,4.923,5.601,sí
+"Regresión L2, respuesta óptima + modelo de compras",2057,77.369,77.08,77.662,2.674,2.475,2.866,sí,2.034,1.838,2.223,sí,0.906,0.734,1.077,sí
+"Regresión L2, respuesta óptima",2057,76.784,76.494,77.075,2.089,1.888,2.281,sí,1.449,1.252,1.642,sí,0.321,0.146,0.492,sí
+Regresión L2 + modelo de compras,2057,76.616,76.32,76.921,1.921,1.719,2.115,sí,1.281,1.083,1.475,sí,0.153,-0.036,0.346,no concluyente
+Siempre la mediana + tasa por precio,2057,76.463,76.157,76.771,1.768,1.665,1.87,sí,1.128,1.029,1.221,sí,0.0,0.0,0.0,
+Gradient boosting + modelo de compras,2057,76.091,75.771,76.387,1.397,1.164,1.62,sí,0.756,0.519,0.982,sí,-0.371,-0.607,-0.162,no
+Regresión L2,2057,76.031,75.735,76.33,1.336,1.138,1.529,sí,0.696,0.497,0.888,sí,-0.432,-0.629,-0.236,no
+Regresión sin entradas + tasa por precio,2057,75.855,75.542,76.179,1.16,1.091,1.233,sí,0.52,0.455,0.585,sí,-0.608,-0.685,-0.532,no
+Siempre la mediana,2057,75.822,75.514,76.13,1.128,1.029,1.221,sí,0.487,0.387,0.586,sí,-0.64,-0.668,-0.611,no
+Gradient boosting,2057,75.463,75.146,75.756,0.769,0.529,0.994,sí,0.128,-0.115,0.353,no concluyente,-0.999,-1.241,-0.789,no
+Siempre lo más común + tasa por precio,2057,75.335,75.019,75.669,0.64,0.611,0.668,sí,0.0,0.0,0.0,,-1.128,-1.221,-1.029,no
+Regresión sin entradas,2057,75.215,74.9,75.533,0.52,0.455,0.585,sí,-0.121,-0.192,-0.049,no,-1.248,-1.332,-1.164,no
+Siempre lo más común,2057,74.695,74.374,75.029,0.0,0.0,0.0,,-0.64,-0.668,-0.611,no,-1.768,-1.87,-1.665,no
+Más común por demografía,2057,73.881,73.583,74.183,-0.814,-0.986,-0.639,no,-1.454,-1.627,-1.284,no,-2.582,-2.77,-2.398,no
+Gemelo GPT4.1-mini (simulación existente),2057,71.718,71.422,72.012,-2.977,-3.247,-2.696,no,-3.617,-3.887,-3.338,no,-4.745,-5.007,-4.483,no
+Azar,2057,59.165,59.088,59.243,-15.53,-15.836,-15.23,no,-16.171,-16.483,-15.871,no,-17.298,-17.582,-17.008,no

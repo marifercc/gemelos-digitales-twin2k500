@@ -1,0 +1,4 @@
+﻿regla,parametro,valor,pct_respuestas_cambiadas,precision,ic95_bajo,ic95_alto,dif_vs_mas_comun,dif_ic95_bajo,dif_ic95_alto,elegido
+A,X,20,24.374,72.667,72.199,73.105,-2.25,-2.475,-2.027,sí
+A,X,30,32.362,72.573,72.114,73.013,-2.344,-2.612,-2.093,
+A,X,40,37.923,72.039,71.569,72.469,-2.879,-3.196,-2.571,

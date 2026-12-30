@@ -1,0 +1,2 @@
+Sin entrenamiento nuevo: se usa el LoRA de lora/ronda_subconjunto/, que ya veía el precio.
+Tiempo de aquel entrenamiento. Real de esta ronda: 99 min (0.34 s por ejemplo)

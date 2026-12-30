@@ -1,0 +1,30 @@
+partido
+GREEN (ola 1)
+numeracy (ola 2)
+ideología (liberal)
+raza
+región
+empleo
+edad
+BES (ola 1)
+ingreso
+agreeableness (ola 1)
+agency (ola 1)
+lossaversion (ola 2)
+depression (ola 3)
+finliteracy (ola 2)
+deductive_certainty (ola 2)
+forwardflow (ola 2)
+openness (ola 1)
+SCC (ola 3)
+sexo
+overplacement (ola 1)
+communion (ola 1)
+anxiety (ola 2)
+estado civil
+needforclosure (ola 3)
+needforcognition (ola 1)
+HI (ola 2)
+dictator_sender (ola 3)
+crt2_score (ola 1)
+asistencia religiosa

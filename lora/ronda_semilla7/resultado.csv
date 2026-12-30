@@ -1,0 +1,13 @@
+﻿metodo,personas,precision,ic95_bajo,ic95_alto,b_menos_metodo,dif_bajo,dif_alto,b_supera,precision_promedio_simple,b_menos_metodo_promedio_simple,dif_bajo_promedio_simple,dif_alto_promedio_simple,b_supera_promedio_simple
+Test-retest (ola 4),200,84.916,83.344,86.445,-12.3,-14.334,-10.201,no,85.592,-13.056,-15.163,-10.867,no
+"Regresión L2, 30 variables y precio, menor error esperado",200,73.961,72.28,75.804,-1.346,-2.63,-0.028,no,73.612,-1.076,-2.547,0.432,no concluyente
+"Regresión L2, 30 variables y precio (referencia de la regla)",200,73.17,71.219,75.207,-0.554,-2.245,1.182,no concluyente,73.031,-0.494,-2.138,1.188,no concluyente
+"b: LoRA, menor error esperado",200,72.616,70.828,74.494,,,,,72.536,,,,
+"a: LoRA, más probable",200,72.282,70.316,74.257,0.333,-0.631,1.333,no concluyente,72.221,0.315,-0.36,1.007,no concluyente
+Mediana y tasa por precio,200,69.302,67.381,71.22,3.314,1.958,4.805,sí,69.325,3.211,1.875,4.692,sí
+"Regresión L2, 30 variables, menor error esperado",200,68.728,66.958,70.515,3.887,1.517,6.224,sí,67.435,5.101,2.346,7.8,sí
+"Regresión L2, 30 variables, sin precio (contexto)",200,67.936,65.996,69.909,4.679,2.165,7.14,sí,66.853,5.683,2.939,8.339,sí
+"Regresión L2, todas las variables",200,67.754,65.693,69.856,4.861,1.902,7.673,sí,67.1,5.436,2.387,8.393,sí
+Mediana por pregunta,200,62.202,60.455,63.981,10.414,8.093,12.704,sí,60.619,11.917,9.313,14.474,sí
+Lo más común,200,57.879,55.985,59.898,14.736,12.102,17.473,sí,57.45,15.086,12.394,17.817,sí
+Azar,200,54.546,54.115,54.974,18.07,16.254,19.998,sí,53.717,18.819,16.824,20.907,sí

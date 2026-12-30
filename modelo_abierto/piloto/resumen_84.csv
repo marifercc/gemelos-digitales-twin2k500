@@ -1,0 +1,14 @@
+﻿metodo,personas,preguntas,precision,ic95_bajo,ic95_alto,b_menos_metodo,dif_bajo,dif_alto,b_supera
+"a: LLM, más probable",200,84,62.505,61.478,63.554,0.051,-0.137,0.244,no concluyente
+"b: LLM, menor error esperado",200,84,62.556,61.489,63.606,,,,
+c: lo más común,200,84,77.673,76.71,78.641,-15.116,-16.607,-13.662,no
+e: mediana,200,84,78.179,77.256,79.06,-15.623,-17.08,-14.198,no
+e+g: mediana y tasa por precio,200,84,79.414,78.465,80.315,-16.858,-18.343,-15.397,no
+d: más común por demografía,200,84,76.672,75.689,77.67,-14.115,-15.655,-12.65,no
+f: regresión L2,200,84,78.184,77.242,79.091,-15.628,-17.085,-14.227,no
+f+: regresión óptima y compras con precio,200,84,80.305,79.404,81.135,-17.749,-19.19,-16.379,no
+Test-retest (ola 4),200,84,84.61,83.732,85.473,-22.054,-23.376,-20.72,no
+solo compras: b,200,38,63.053,61.711,64.395,,,,
+"solo compras: g, tasa por producto y precio",200,38,73.487,71.908,75.039,-10.434,-12.355,-8.368,no
+solo compras: f,200,38,63.75,62.434,65.105,-0.697,-2.303,0.895,no concluyente
+"solo compras: f+, con precio",200,38,74.75,73.289,76.303,-11.697,-13.487,-9.868,no

@@ -1,0 +1,9 @@
+﻿perfil,plan,llamadas,tokens_por_perfil,millones_entrada,millones_salida,usd_sin_cache,usd_con_cache,usd_batch
+Texto (olas 1-3),mínimo,2900,26812.98,80.31,0.51,32.94,12.02,16.47
+Texto (olas 1-3),completo,4200,26812.98,115.87,0.66,47.41,16.04,23.7
+JSON (olas 1-3),mínimo,2900,34042.24,101.28,0.51,41.32,14.77,20.66
+JSON (olas 1-3),completo,4200,34042.24,146.23,0.66,59.55,19.72,29.78
+Resumen,mínimo,2900,2864.62,10.86,0.51,5.16,2.92,2.58
+Resumen,completo,4200,2864.62,15.29,0.66,7.18,3.82,3.59
+Resumen + JSON,mínimo,2900,36906.86,109.59,0.51,44.64,15.86,22.32
+Resumen + JSON,completo,4200,36906.86,158.26,0.66,64.37,21.19,32.18

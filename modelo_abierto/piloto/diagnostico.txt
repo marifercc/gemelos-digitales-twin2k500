@@ -1,0 +1,10 @@
+2 opciones (10184 respuestas): LLM {'A': 32, 'B': 68} | real {'A': 50, 'B': 50}
+4 opciones (200 respuestas): LLM {'C': 100} | real {'A': 29, 'B': 25, 'C': 29, 'D': 17}
+5 opciones (2400 respuestas): LLM {'A': 0, 'B': 41, 'C': 5, 'D': 11, 'E': 44} | real {'A': 13, 'B': 10, 'C': 14, 'D': 26, 'E': 36}
+6 opciones (1200 respuestas): LLM {'B': 0, 'C': 22, 'D': 4, 'E': 56, 'F': 17} | real {'A': 9, 'B': 14, 'C': 23, 'D': 23, 'E': 18, 'F': 13}
+7 opciones (1800 respuestas): LLM {'A': 29, 'B': 2, 'C': 0, 'E': 21, 'F': 7, 'G': 41} | real {'A': 9, 'B': 11, 'C': 10, 'D': 9, 'E': 23, 'F': 25, 'G': 14}
+10 opciones (200 respuestas): LLM {'G': 52, 'I': 15, 'J': 33} | real {'A': 18, 'B': 25, 'C': 18, 'D': 10, 'E': 5, 'F': 6, 'G': 2, 'H': 0, 'I': 6, 'J': 10}
+Lectura del perfil, % correcto: {'QID12': 100, 'QID13': 100, 'QID20': 70, 'QID22': 55} (sexo, edad, partido, ideología)
+Invertir opciones (284 respuestas): misma opción elegida 37%
+Precisión simple: original 55.5, invertido 53.1, promedio de ambos 50.4
+Azar en esas mismas respuestas: 57.3

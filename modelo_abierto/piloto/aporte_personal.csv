@@ -1,0 +1,47 @@
+﻿preguntas,metodo,personas,aporte_personal,ic95_bajo,ic95_alto,positivo,pct_respuestas_que_cambian
+20 elegidas,"a: LLM, más probable",200,0.662,-0.172,1.466,no concluyente,14.474
+20 elegidas,"b: LLM, menor error esperado",200,0.509,-0.312,1.275,no concluyente,18.64
+84 restantes,"a: LLM, más probable",200,0.751,0.228,1.281,sí,22.909
+84 restantes,"b: LLM, menor error esperado",200,0.632,0.132,1.158,sí,24.162
+20 elegidas sin deportaciones,"a: LLM, más probable",200,1.091,0.108,2.041,sí,15.536
+20 elegidas sin deportaciones,"b: LLM, menor error esperado",200,0.88,-0.06,1.798,no concluyente,20.032
+False Cons. self _9,"a: LLM, más probable",200,0.0,-0.375,0.375,no concluyente,1.0
+False Cons. self _9,"b: LLM, menor error esperado",200,0.0,-0.375,0.375,no concluyente,1.0
+"Compra: Cinnamon Toast Crunch Breakfast Cereal, Crispy Cinnamon Cereal, Family Size, 18.8 oz","a: LLM, más probable",200,1.0,-6.5,8.5,no concluyente,30.0
+"Compra: Cinnamon Toast Crunch Breakfast Cereal, Crispy Cinnamon Cereal, Family Size, 18.8 oz","b: LLM, menor error esperado",200,1.0,-6.5,8.5,no concluyente,30.0
+False Cons. self _6,"a: LLM, más probable",200,8.75,3.125,14.128,sí,51.0
+False Cons. self _6,"b: LLM, menor error esperado",200,7.625,2.25,12.875,sí,65.0
+Compra: Purina Fancy Feast Chicken Feast Classic Grain Free Wet Cat Food Pate - 3 oz. Can,"a: LLM, más probable",200,0.5,-7.0,8.0,no concluyente,31.5
+Compra: Purina Fancy Feast Chicken Feast Classic Grain Free Wet Cat Food Pate - 3 oz. Can,"b: LLM, menor error esperado",200,0.5,-7.0,8.0,no concluyente,31.5
+Q172,"a: LLM, más probable",70,0.0,0.0,0.0,no concluyente,0.0
+Q172,"b: LLM, menor error esperado",70,0.0,0.0,0.0,no concluyente,0.0
+Omission bias,"a: LLM, más probable",200,0.0,0.0,0.0,no concluyente,0.0
+Omission bias,"b: LLM, menor error esperado",200,0.0,0.0,0.0,no concluyente,0.0
+Denominator neglect,"a: LLM, más probable",200,0.0,0.0,0.0,no concluyente,0.0
+Denominator neglect,"b: LLM, menor error esperado",200,0.0,0.0,0.0,no concluyente,0.0
+Q193,"a: LLM, más probable",94,0.0,0.0,0.0,no concluyente,0.0
+Q193,"b: LLM, menor error esperado",94,0.0,0.0,0.0,no concluyente,0.0
+Q203_6,"a: LLM, más probable",104,0.0,0.0,0.0,no concluyente,0.0
+Q203_6,"b: LLM, menor error esperado",104,0.0,0.0,0.0,no concluyente,0.0
+Q198_10,"a: LLM, más probable",96,-1.042,-3.448,0.0,no concluyente,1.042
+Q198_10,"b: LLM, menor error esperado",96,-1.042,-3.448,0.0,no concluyente,1.042
+nonseparabilty bene _3,"a: LLM, más probable",200,0.667,-1.5,3.0,no concluyente,6.0
+nonseparabilty bene _3,"b: LLM, menor error esperado",200,0.583,-1.75,2.835,no concluyente,9.0
+nonseparabilty bene _4,"a: LLM, más probable",200,1.833,-3.583,7.083,no concluyente,45.5
+nonseparabilty bene _4,"b: LLM, menor error esperado",200,-0.25,-5.25,4.75,no concluyente,69.0
+Q184,"a: LLM, más probable",98,0.0,0.0,0.0,no concluyente,0.0
+Q184,"b: LLM, menor error esperado",98,0.0,0.0,0.0,no concluyente,0.0
+Q174,"a: LLM, más probable",82,0.0,0.0,0.0,no concluyente,0.0
+Q174,"b: LLM, menor error esperado",82,0.0,0.0,0.0,no concluyente,0.0
+Q159_2,"a: LLM, más probable",111,0.0,0.0,0.0,no concluyente,0.0
+Q159_2,"b: LLM, menor error esperado",111,-0.0,-0.531,0.536,no concluyente,1.802
+Q159_1,"a: LLM, más probable",111,0.0,0.0,0.0,no concluyente,0.0
+Q159_1,"b: LLM, menor error esperado",111,0.0,0.0,0.0,no concluyente,0.0
+Q192,"a: LLM, más probable",106,0.0,0.0,0.0,no concluyente,0.0
+Q192,"b: LLM, menor error esperado",106,0.0,0.0,0.0,no concluyente,0.0
+Q157,"a: LLM, más probable",95,0.0,0.0,0.0,no concluyente,0.0
+Q157,"b: LLM, menor error esperado",95,0.421,-0.36,1.277,no concluyente,4.211
+Q189,"a: LLM, más probable",75,-0.889,-4.762,3.253,no concluyente,26.667
+Q189,"b: LLM, menor error esperado",75,-0.296,-2.588,1.952,no concluyente,53.333
+Q162,"a: LLM, más probable",94,3.369,-2.51,9.295,no concluyente,47.872
+Q162,"b: LLM, menor error esperado",94,3.014,-2.605,8.491,no concluyente,55.319

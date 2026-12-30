@@ -1,0 +1,5 @@
+Primeros 104 ejemplos: 0.36 s por ejemplo; memoria máxima 7.1 GB
+Estimado ronda 1 (6000 ejemplos): 36 min
+Estimado ronda completa, 2057 x 20: 4.1 h
+Estimado ronda completa sin las 200 de prueba, 1857 x 20: 3.7 h
+Real ronda 1: 36 min (0.36 s por ejemplo)

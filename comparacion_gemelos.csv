@@ -1,0 +1,127 @@
+﻿pregunta,tema,n,corr_persona,corr_gemelo,coincide_persona,coincide_gemelo,gemelo_constante
+False Cons. self _1,Opiniones políticas propias,2057,0.7882,0.534,0.6432,0.3787,False
+False Cons. self _2,Opiniones políticas propias,2057,0.6738,0.5047,0.5493,0.4103,False
+False Cons. self _3,Opiniones políticas propias,2057,0.7517,0.551,0.6106,0.4322,False
+False Cons. self _4,Opiniones políticas propias,2057,0.7512,0.5361,0.6719,0.4409,False
+False Cons. self _5,Opiniones políticas propias,2057,0.5481,0.2659,0.5659,0.3583,False
+False Cons. self _6,Opiniones políticas propias,2057,0.8049,0.5821,0.6534,0.4473,False
+False Cons. self _7,Opiniones políticas propias,2057,0.6943,0.4154,0.6684,0.5221,False
+False Cons. self _8,Opiniones políticas propias,2057,0.7229,0.4593,0.6743,0.2353,False
+False Cons. self _9,Opiniones políticas propias,2057,0.7915,0.5441,0.6135,0.333,False
+False Cons. self _10,Opiniones políticas propias,2057,0.5923,0.0519,0.5114,0.1279,False
+Q156_1,Tasa base (ingenieros y abogados),1015,0.2831,0.0356,0.2818,0.3192,False
+Form A _1,Tasa base (ingenieros y abogados),1042,0.4005,-0.0215,0.2745,0.3484,False
+Q158,Encuadre (enfermedad),1054,0.3313,0.0228,0.3596,0.1442,False
+Q157,Encuadre (enfermedad),1003,0.3625,-0.037,0.3998,0.3011,False
+Q160_1,Conjunción (Linda),1029,0.3051,-0.0315,0.3683,0.2323,False
+Q160_2,Conjunción (Linda),1029,0.4056,-0.0124,0.3965,0.2595,False
+Q160_3,Conjunción (Linda),1029,0.3796,0.0257,0.3654,0.2012,False
+Q159_1,Conjunción (Linda),1028,0.3241,0.0397,0.3726,0.2305,False
+Q159_2,Conjunción (Linda),1028,0.4238,0.0885,0.3833,0.2636,False
+Q159_3,Conjunción (Linda),1028,0.402,0.0411,0.4523,0.3765,False
+Q162,Sesgo de resultado (cirugía),1006,0.4321,0.0461,0.4831,0.4881,False
+Q161,Sesgo de resultado (cirugía),1051,0.4517,-0.0119,0.5186,0.5233,False
+Q163,Anclaje (países y secuoyas),1001,0.4682,,0.7942,0.7982,True
+Q164,Anclaje (países y secuoyas),1001,0.6321,0.0266,0.2408,0.1049,False
+Q165,Anclaje (países y secuoyas),1056,0.3373,0.0242,0.8078,0.7178,False
+Q166,Anclaje (países y secuoyas),1056,0.5309,-0.0077,0.2225,0.1013,False
+Q167,Anclaje (países y secuoyas),1049,0.448,,0.938,0.9438,True
+Q168,Anclaje (países y secuoyas),1049,0.6418,-0.0201,0.2193,0.0372,False
+Q169,Anclaje (países y secuoyas),1008,0.4994,,0.7768,0.6875,True
+Q170,Anclaje (países y secuoyas),1008,0.5507,-0.0165,0.1806,0.0228,False
+Q171,"Apuestas, seguridad vial y auto",734,0.4954,0.0988,0.5027,0.1935,False
+Q174,"Apuestas, seguridad vial y auto",734,0.5918,0.2236,0.5722,0.4346,False
+Q177,"Apuestas, seguridad vial y auto",734,0.6771,0.2105,0.4646,0.248,False
+Q172,"Apuestas, seguridad vial y auto",672,0.5069,0.0682,0.4405,0.2098,False
+Q175,"Apuestas, seguridad vial y auto",672,0.5212,0.1649,0.6071,0.5104,False
+Q178,"Apuestas, seguridad vial y auto",672,0.6399,0.2267,0.506,0.2872,False
+Q173,"Apuestas, seguridad vial y auto",651,0.4751,0.0229,0.4178,0.2243,False
+Q176,"Apuestas, seguridad vial y auto",651,0.6016,0.2013,0.6452,0.5407,False
+Q179,"Apuestas, seguridad vial y auto",651,0.6277,0.1843,0.4916,0.2995,False
+Q181,Costo hundido (café),1035,0.4596,0.0038,0.3758,0.1575,False
+Q182,Costo hundido (café),1022,0.3699,-0.0112,0.2798,0.1908,False
+Q183,Ahorro absoluto o relativo,1031,0.5135,0.0266,0.8089,0.71,False
+Q184,Ahorro absoluto o relativo,1026,0.4837,0.0022,0.7739,0.6179,False
+Q189,Pagar o cobrar por un riesgo,712,0.6638,0.1993,0.4747,0.2486,False
+Q190,Pagar o cobrar por un riesgo,673,0.6669,0.0242,0.4264,0.0936,False
+Q191,Pagar o cobrar por un riesgo,672,0.6517,0.0245,0.5714,0.3854,False
+Q192,Paradoja de Allais,1050,0.4911,,0.7705,0.6362,True
+Q193,Paradoja de Allais,1007,0.399,,0.709,0.3774,True
+Q194,Sesgo a favor de lo propio (autos),1014,0.5845,0.219,0.4527,0.2574,False
+Q195,Sesgo a favor de lo propio (autos),1043,0.5719,0.1491,0.4583,0.2665,False
+Q198_1,Predecir cartas y dados,1031,0.1174,,0.8729,0.9214,True
+Q198_2,Predecir cartas y dados,1031,0.2585,,0.8264,0.87,True
+Q198_3,Predecir cartas y dados,1031,0.2824,,0.7381,0.7721,True
+Q198_4,Predecir cartas y dados,1031,0.2048,,0.7265,0.7924,True
+Q198_5,Predecir cartas y dados,1031,0.1927,,0.7381,0.7944,True
+Q198_6,Predecir cartas y dados,1031,0.2286,,0.709,0.7498,True
+Q198_7,Predecir cartas y dados,1031,0.21,,0.6964,0.7381,True
+Q198_8,Predecir cartas y dados,1031,0.2,,0.6596,0.6984,True
+Q198_9,Predecir cartas y dados,1031,0.2311,,0.6702,0.6741,True
+Q198_10,Predecir cartas y dados,1031,0.278,,0.6964,0.709,True
+Q203_1,Predecir cartas y dados,1026,0.175,,0.9337,0.96,True
+Q203_2,Predecir cartas y dados,1026,0.2484,,0.8207,0.8665,True
+Q203_3,Predecir cartas y dados,1026,0.3644,,0.7173,0.6589,True
+Q203_4,Predecir cartas y dados,1026,0.1944,,0.7456,0.8099,True
+Q203_5,Predecir cartas y dados,1026,0.3076,,0.6784,0.6267,True
+Q203_6,Predecir cartas y dados,1026,0.3231,,0.6745,0.6072,True
+nonseparabilty bene _1,Beneficio de tecnologías,2057,0.5528,0.1708,0.5727,0.4161,False
+nonseparabilty bene _2,Beneficio de tecnologías,2057,0.6533,0.1046,0.4964,0.1672,False
+nonseparabilty bene _3,Beneficio de tecnologías,2057,0.6253,0.0662,0.3957,0.1643,False
+nonseparabilty bene _4,Beneficio de tecnologías,2057,0.6643,0.097,0.4108,0.1823,False
+nonseparability ris _1,Riesgo de tecnologías,2057,0.4463,-0.0072,0.4171,0.212,False
+nonseparability ris _2,Riesgo de tecnologías,2057,0.5558,0.0652,0.4886,0.3014,False
+nonseparability ris _3,Riesgo de tecnologías,2057,0.5138,0.0821,0.4473,0.3262,False
+nonseparability ris _4,Riesgo de tecnologías,2057,0.5636,0.0825,0.4793,0.3277,False
+Omission bias,Omisión (vacuna),2057,0.5751,0.1263,0.5318,0.3909,False
+Denominator neglect,Denominador (canicas),2057,0.4037,-0.0426,0.7219,0.5673,False
+False cons. others _1,Apoyo que cree que hay en el público,2057,0.5616,0.1781,0.1133,0.052,False
+False cons. others _2,Apoyo que cree que hay en el público,2057,0.5016,0.083,0.0841,0.0452,False
+False cons. others _3,Apoyo que cree que hay en el público,2057,0.5699,0.1725,0.0822,0.0365,False
+False cons. others _4,Apoyo que cree que hay en el público,2057,0.5496,0.1778,0.0831,0.0433,False
+False cons. others _5,Apoyo que cree que hay en el público,2057,0.4543,0.0386,0.0773,0.0476,False
+False cons. others _6,Apoyo que cree que hay en el público,2057,0.4804,0.1596,0.0817,0.0316,False
+False cons. others _7,Apoyo que cree que hay en el público,2057,0.5676,0.1014,0.0977,0.0535,False
+False cons. others _10,Apoyo que cree que hay en el público,2057,0.5627,0.1206,0.087,0.0306,False
+False cons. others _11,Apoyo que cree que hay en el público,2057,0.5534,0.0681,0.0933,0.0297,False
+False cons. others _12,Apoyo que cree que hay en el público,2057,0.5277,-0.0811,0.0841,0.0282,False
+"Compra: ARM & HAMMER Pure Baking Soda, For Baking, Cleaning & Deodorizing, 1 lb Box",Compra de productos (a igual precio),2057,0.4109,0.049,0.8439,0.8211,False
+"Compra: Angel Soft Toilet Paper, 9 Mega Rolls, Soft and Strong Toilet Tissue",Compra de productos (a igual precio),2057,0.5023,0.099,0.8347,0.6787,False
+"Compra: Bounty Select-a-Size Paper Towels, 12 Double Rolls, White",Compra de productos (a igual precio),2057,0.4682,0.1016,0.8517,0.7161,False
+"Compra: Bud Light Beer, 24 Pack, 12 fl oz Aluminum Cans, 4.2% ABV, Domestic Lager",Compra de productos (a igual precio),2057,0.554,0.0429,0.8824,0.7973,False
+"Compra: Capri Sun Variety Pack with Fruit Punch, Strawberry Kiwi & Pacific Cooler Juice Box Pouches, 30 ct Box, 6 fl oz Pouches",Compra de productos (a igual precio),2057,0.5773,0.0976,0.8425,0.6894,False
+"Compra: Chobani Non-Fat Greek Yogurt, Vanilla Blended 32 oz, Plastic",Compra de productos (a igual precio),2057,0.5545,0.0735,0.8274,0.6193,False
+"Compra: Cinnamon Toast Crunch Breakfast Cereal, Crispy Cinnamon Cereal, Family Size, 18.8 oz",Compra de productos (a igual precio),2057,0.5694,0.096,0.8342,0.6422,False
+"Compra: Coca-Cola Soda Pop, 12 fl oz, 12 Pack Cans",Compra de productos (a igual precio),2057,0.6079,0.0993,0.8673,0.7146,False
+"Compra: Coca-Cola Zero Sugar Soda Pop, 16.9 fl oz, 6 Pack Cans",Compra de productos (a igual precio),2057,0.5938,0.0637,0.8508,0.6816,False
+"Compra: Doritos Nacho Cheese Tortilla Snack Chips, Party Size, 14.5 oz Bag",Compra de productos (a igual precio),2057,0.5677,0.098,0.8614,0.7054,False
+"Compra: Duracell Coppertop AA Battery, Long Lasting Double A Batteries, 16 Pack",Compra de productos (a igual precio),2057,0.5119,0.0909,0.841,0.6976,False
+"Compra: Eggland's Best Classic Extra Large White Eggs, 12 count",Compra de productos (a igual precio),2057,0.5633,0.1167,0.8799,0.72,False
+"Compra: Equate Value Size Honey Lemon Cough Drops with Menthol, 160 Count",Compra de productos (a igual precio),2057,0.5342,0.0325,0.8133,0.6033,False
+"Compra: Folgers Classic Roast Ground Coffee, Medium Roast, 40.3-Ounce Canister",Compra de productos (a igual precio),2057,0.5791,0.0295,0.8498,0.6719,False
+"Compra: Fresh Raspberries, 12 oz Container",Compra de productos (a igual precio),2057,0.5402,0.047,0.8483,0.667,False
+Compra: Goya Cooked Ham 16 oz,Compra de productos (a igual precio),2057,0.5745,0.1009,0.9183,0.8702,False
+"Compra: Great Value All Natural Chicken Wing Sections, 4 lb (Frozen)",Compra de productos (a igual precio),2057,0.5398,0.0765,0.8177,0.6607,False
+Compra: Great Value Milk Whole Vitamin D Gallon,Compra de productos (a igual precio),2057,0.6215,0.0985,0.8624,0.596,False
+"Compra: HARIBO Goldbears Original Gummy Bears, 28.8oz Stand Up Bag",Compra de productos (a igual precio),2057,0.5896,0.0504,0.8503,0.6855,False
+"Compra: Haagen Dazs Coffee Ice Cream, Gluten Free, Kosher, 14.0 oz",Compra de productos (a igual precio),2057,0.5464,0.0145,0.8114,0.5503,False
+"Compra: Hershey's Milk Chocolate Candy, Bars 1.55 oz, 6 Count",Compra de productos (a igual precio),2057,0.5306,0.024,0.8381,0.6811,False
+"Compra: Horizon Organic Shelf-Stable Whole Milk Boxes, 8 oz., 12 Pack",Compra de productos (a igual precio),2057,0.4571,0.0756,0.8347,0.7735,False
+"Compra: John Soules Foods Chicken Breast Fajita Strips, Refrigerated, 16oz, 18g Protein per 3oz Serving Size",Compra de productos (a igual precio),2057,0.502,0.0265,0.7871,0.5644,False
+"Compra: Kool Aid Jammers Variety Pack with Tropical Punch, Grape & Cherry Kids Drink 0% Juice Box Pouches, 30 Ct Box, 6 fl oz Pouches",Compra de productos (a igual precio),2057,0.5755,0.0915,0.8425,0.7112,False
+"Compra: Land O Lakes Salted Stick Butter, 16 oz, 4 Sticks",Compra de productos (a igual precio),2057,0.5383,0.0776,0.8478,0.6714,False
+"Compra: Lay's Classic Potato Snack Chips, Party Size, 13 oz Bag",Compra de productos (a igual precio),2057,0.5435,0.1227,0.8532,0.7355,False
+"Compra: Little Debbie Oatmeal Creme Pies, 12 ct, 16.2 oz",Compra de productos (a igual precio),2057,0.6208,0.0779,0.8279,0.5882,False
+"Compra: Little Debbie Zebra Cakes, 13 oz",Compra de productos (a igual precio),2057,0.595,0.0386,0.8274,0.6155,False
+"Compra: Maruchan Ramen Noodle Chicken Flavor Soup, 3 Oz, 12 Count Shelf Stable Package",Compra de productos (a igual precio),2057,0.536,0.0491,0.8415,0.7025,False
+"Compra: OZARKA Brand 100% Natural Spring Water, 16.9-ounce plastic bottles (Pack of 35)",Compra de productos (a igual precio),2057,0.5433,0.1772,0.8605,0.7696,False
+"Compra: Oscar Mayer Chopped Ham & Water product Deli Lunch Meat, 16 Oz Package",Compra de productos (a igual precio),2057,0.5809,0.0488,0.8255,0.6281,False
+"Compra: Oscar Mayer Classic Uncured Beef Franks Hot Dogs, 10 ct Pack",Compra de productos (a igual precio),2057,0.6033,0.0662,0.8337,0.615,False
+"Compra: Oscar Mayer Fully Cooked Original Bacon, 2.52 oz Box",Compra de productos (a igual precio),2057,0.5724,0.0187,0.8182,0.6033,False
+"Compra: Pop-Ice Assorted Fruit Freezer Ice Pops, Gluten-Free Snack, 1.5 oz, 80 Count Fruit Pops",Compra de productos (a igual precio),2057,0.4945,0.1053,0.7856,0.6471,False
+"Compra: Purex Liquid Laundry Detergent Plus OXI, Stain Defense Technology, 128 Fluid Ounces, 85 Wash Loads",Compra de productos (a igual precio),2057,0.5275,0.0728,0.8206,0.6315,False
+"Compra: Purina Dog Chow Complete, Dry Dog Food for Adult Dogs High Protein, Real Chicken, 44 lb Bag",Compra de productos (a igual precio),2057,0.5781,0.052,0.8303,0.6383,False
+Compra: Purina Fancy Feast Chicken Feast Classic Grain Free Wet Cat Food Pate - 3 oz. Can,Compra de productos (a igual precio),2057,0.5937,0.028,0.807,0.562,False
+"Compra: Smart Ones Three Cheese Ziti Marinara Frozen Meal, 9 Oz Box",Compra de productos (a igual precio),2057,0.5296,0.0117,0.7895,0.5187,False
+"Compra: Stella Artois Lager, 12 Pack, 11.2 fl oz Glass Bottles, 5% ABV, Domestic Beer",Compra de productos (a igual precio),2057,0.6107,0.0367,0.8726,0.7268,False
+"Compra: Tylenol Extra Strength Caplets with 500 mg Acetaminophen, 100 Ct",Compra de productos (a igual precio),2057,0.5192,0.0124,0.824,0.5751,False

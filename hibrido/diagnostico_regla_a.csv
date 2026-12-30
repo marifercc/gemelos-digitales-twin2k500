@@ -1,0 +1,55 @@
+﻿X,tarea,respuestas_cambiadas,pct_cambiadas,acierto_gemelo,acierto_mas_comun
+20,TODAS,23876,24.68,69.96,74.24
+20,Allais,0,0.0,,
+20,WTA/WTP-Thaler,436,42.37,68.71,69.06
+20,absolute vs. relative savings,0,0.0,,
+20,anchoring and adjustment,2052,99.71,62.98,73.23
+20,base rate,122,11.86,68.94,86.47
+20,conjunction problem (Linda),709,22.97,66.6,80.82
+20,denominator neglect,0,0.0,,
+20,false consensus,14551,70.7,70.62,73.51
+20,framing problem,375,36.44,60.16,79.25
+20,less is more,592,19.18,68.39,64.27
+20,myside,125,12.15,75.36,78.88
+20,non-separability of risks and benefits,3920,47.62,75.63,78.04
+20,omission,39,3.79,61.54,76.07
+20,outcome bias,11,1.07,78.79,74.24
+20,pricing,108,0.26,38.89,61.11
+20,prob matching vs. max,0,0.0,,
+20,sunk cost fallacy,836,81.24,61.63,72.75
+30,TODAS,31487,32.55,71.07,74.39
+30,Allais,0,0.0,,
+30,WTA/WTP-Thaler,466,45.29,69.96,70.24
+30,absolute vs. relative savings,29,2.82,31.03,68.97
+30,anchoring and adjustment,2052,99.71,62.98,73.23
+30,base rate,122,11.86,68.94,86.47
+30,conjunction problem (Linda),2583,83.67,75.14,81.7
+30,denominator neglect,0,0.0,,
+30,false consensus,16143,78.44,71.4,73.79
+30,framing problem,1028,99.9,69.63,79.18
+30,less is more,2148,69.58,73.26,68.39
+30,myside,908,88.24,76.61,78.55
+30,non-separability of risks and benefits,4106,49.88,75.98,78.29
+30,omission,80,7.77,65.42,68.75
+30,outcome bias,11,1.07,78.79,74.24
+30,pricing,782,1.9,46.16,53.84
+30,prob matching vs. max,0,0.0,,
+30,sunk cost fallacy,1029,100.0,65.24,73.02
+40,TODAS,36784,38.03,70.75,72.37
+40,Allais,0,0.0,,
+40,WTA/WTP-Thaler,467,45.38,70.0,70.31
+40,absolute vs. relative savings,130,12.63,35.38,64.62
+40,anchoring and adjustment,2052,99.71,62.98,73.23
+40,base rate,122,11.86,68.94,86.47
+40,conjunction problem (Linda),2583,83.67,75.14,81.7
+40,denominator neglect,161,15.65,27.33,72.67
+40,false consensus,16927,82.25,71.81,73.9
+40,framing problem,1028,99.9,69.63,79.18
+40,less is more,2254,73.02,73.59,68.71
+40,myside,908,88.24,76.61,78.55
+40,non-separability of risks and benefits,5595,67.97,78.32,80.18
+40,omission,80,7.77,65.42,68.75
+40,outcome bias,11,1.07,78.79,74.24
+40,pricing,3437,8.35,56.74,43.26
+40,prob matching vs. max,0,0.0,,
+40,sunk cost fallacy,1029,100.0,65.24,73.02

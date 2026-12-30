@@ -1,0 +1,3 @@
+Primeros 104 ejemplos: 0.35 s por ejemplo; memoria máxima 6.9 GB
+Estimado de esta ronda (17315 ejemplos): 102 min
+Real de esta ronda: 99 min (0.34 s por ejemplo)

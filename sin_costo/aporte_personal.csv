@@ -1,0 +1,10 @@
+﻿metodo,alcance,precision_propia,precision_con_datos_ajenos,aporte_personal,ic95_bajo,ic95_alto,misma_regla_sin_datos_personales,mejora_neta,mejora_neta_bajo,mejora_neta_alto
+Más común por demografía,17 tareas,73.881,73.377,0.504,0.331,0.667,Siempre lo más común,-0.814,-0.986,-0.639
+Regresión L2,17 tareas,76.031,73.941,2.089,1.91,2.267,Regresión sin entradas,0.816,0.629,0.998
+Gradient boosting,17 tareas,75.463,72.468,2.996,2.778,3.21,Regresión sin entradas,0.249,0.023,0.462
+"Regresión L2, respuesta óptima",17 tareas,76.784,74.823,1.961,1.793,2.125,Siempre la mediana,0.962,0.785,1.138
+Regresión L2 + modelo de compras,17 tareas,76.616,74.526,2.09,1.913,2.265,Regresión sin entradas + tasa por precio,0.761,0.578,0.942
+Gradient boosting + modelo de compras,17 tareas,76.091,73.094,2.997,2.781,3.207,Regresión sin entradas + tasa por precio,0.236,0.008,0.452
+"Regresión L2, respuesta óptima + modelo de compras",17 tareas,77.369,75.408,1.961,1.796,2.128,Siempre la mediana + tasa por precio,0.906,0.734,1.077
+"Modelo con producto, precio y puntajes",solo compras,74.595,71.272,3.323,2.99,3.641,Tasa por producto y precio,1.168,0.839,1.502
+"Modelo con producto, precio, puntajes e interacciones",solo compras,74.61,70.915,3.695,3.34,4.04,Tasa por producto y precio,1.183,0.835,1.53

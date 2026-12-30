@@ -1,0 +1,5 @@
+Modelo: Qwen/Qwen2.5-3B-Instruct, float16, hasta 600 tokens de preguntas por pasada
+Medido con 10 personas: 17.70 s por persona, con perfil propio y ajeno (160 preguntas); carga 13 s
+Perfil: 4061 tokens en promedio; memoria máxima 6.6 GB
+Estimado para 200 personas: 59 min
+Estimado para 2057 personas: 10.1 h

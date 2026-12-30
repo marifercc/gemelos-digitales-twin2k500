@@ -1,0 +1,27 @@
+﻿metodo,preguntas,personas,aporte_personal,ic95_bajo,ic95_alto,positivo,pct_respuestas_que_cambian
+"a: LoRA, más probable",total,200,4.592,3.285,5.899,sí,21.979
+"a: LoRA, más probable",4 políticas,200,10.625,8.0,13.125,sí,48.75
+"a: LoRA, más probable",5 compras,200,0.0,-0.6,0.6,no concluyente,1.0
+"a: LoRA, más probable",False Cons. self _9,200,10.25,6.5,13.75,sí,40.0
+"a: LoRA, más probable",False Cons. self _3,200,11.75,8.25,15.25,sí,56.5
+"a: LoRA, más probable","Compra: Little Debbie Oatmeal Creme Pies, 12 ct, 16.2 oz",200,0.0,0.0,0.0,no concluyente,0.0
+"a: LoRA, más probable",False Cons. self _6,200,9.25,5.5,12.878,sí,49.5
+"a: LoRA, más probable","Compra: John Soules Foods Chicken Breast Fajita Strips, Refrigerated, 16oz, 18g Protein per 3oz Serving Size",200,0.0,-1.5,1.5,no concluyente,1.0
+"a: LoRA, más probable","Compra: Cinnamon Toast Crunch Breakfast Cereal, Crispy Cinnamon Cereal, Family Size, 18.8 oz",200,0.0,0.0,0.0,no concluyente,0.0
+"a: LoRA, más probable",Compra: Great Value Milk Whole Vitamin D Gallon,200,-0.5,-1.5,0.0,no concluyente,0.5
+"a: LoRA, más probable",Q172,70,-0.714,-4.886,3.573,no concluyente,15.714
+"a: LoRA, más probable",False Cons. self _4,200,11.25,7.625,15.0,sí,49.0
+"a: LoRA, más probable","Compra: Haagen Dazs Coffee Ice Cream, Gluten Free, Kosher, 14.0 oz",200,0.5,-2.0,3.0,no concluyente,3.5
+"b: LoRA, menor error esperado",total,200,2.425,1.64,3.182,sí,20.749
+"b: LoRA, menor error esperado",4 políticas,200,5.625,4.093,7.219,sí,47.25
+"b: LoRA, menor error esperado",5 compras,200,0.0,-0.6,0.6,no concluyente,1.0
+"b: LoRA, menor error esperado",False Cons. self _9,200,6.25,3.5,8.75,sí,45.5
+"b: LoRA, menor error esperado",False Cons. self _3,200,6.75,4.625,8.875,sí,47.0
+"b: LoRA, menor error esperado","Compra: Little Debbie Oatmeal Creme Pies, 12 ct, 16.2 oz",200,0.0,0.0,0.0,no concluyente,0.0
+"b: LoRA, menor error esperado",False Cons. self _6,200,4.5,2.375,6.625,sí,48.5
+"b: LoRA, menor error esperado","Compra: John Soules Foods Chicken Breast Fajita Strips, Refrigerated, 16oz, 18g Protein per 3oz Serving Size",200,0.0,-1.5,1.5,no concluyente,1.0
+"b: LoRA, menor error esperado","Compra: Cinnamon Toast Crunch Breakfast Cereal, Crispy Cinnamon Cereal, Family Size, 18.8 oz",200,0.0,0.0,0.0,no concluyente,0.0
+"b: LoRA, menor error esperado",Compra: Great Value Milk Whole Vitamin D Gallon,200,-0.5,-1.5,0.0,no concluyente,0.5
+"b: LoRA, menor error esperado",Q172,70,0.0,0.0,0.0,no concluyente,0.0
+"b: LoRA, menor error esperado",False Cons. self _4,200,5.0,2.872,7.128,sí,48.0
+"b: LoRA, menor error esperado","Compra: Haagen Dazs Coffee Ice Cream, Gluten Free, Kosher, 14.0 oz",200,0.5,-2.0,3.0,no concluyente,3.5
