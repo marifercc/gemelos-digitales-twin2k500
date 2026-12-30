@@ -103,3 +103,7 @@ python lora/tasa_baja/analizar.py
 ## Fuente de los datos
 
 Toubia, O., Gui, G. Z., Peng, T., Merlau, D. J., Li, A. y Chen, H. (2025). *Twin-2K-500: A Dataset for Building Digital Twins of 2,000 People*. [arXiv:2505.17479](https://arxiv.org/abs/2505.17479). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## Licencia
+
+El código de este repositorio tiene licencia [MIT](LICENSE). Los datos de Twin-2K-500 conservan la suya, CC BY 4.0.
