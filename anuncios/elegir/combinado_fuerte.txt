@@ -1,0 +1,34 @@
+Comprobación:
+  Embeddings: mismo titular que en elegir.py en 100.0% de los grupos
+  Qwen sin afinar + regresión: mismo titular que en elegir.py en 100.0% de los grupos
+  Modelo chico afinado vuelto a entrenar (semilla 0, vuelta 1): 78.7% en el examen de pares (antes 78.7%)
+  Examen de pares, Embeddings+Qwen: 79.2% y 79.7%
+  Examen de pares, Chico+Qwen: 81.0% y 81.6%
+  Examen de pares, Los tres: 80.9% y 81.1%
+
+2915 grupos de 2862 pruebas
+Quién escoge                         clics extra vs azar (IC 95%)   escoge el mejor
+Embeddings                           +14.0% (+12.7 a +15.2)         39.5%
+Qwen sin afinar + regresión          +15.9% (+14.6 a +17.1)         42.1%
+Modelo chico afinado                 +16.4% (+15.2 a +17.6)         42.5%
+Embeddings+Qwen: promedio            +16.8% (+15.6 a +18.0)         42.4%
+Embeddings+Qwen: misma escala        +16.8% (+15.6 a +18.0)         42.3%
+Chico+Qwen: promedio                 +17.2% (+16.0 a +18.5)         44.0%
+Chico+Qwen: misma escala             +17.4% (+16.2 a +18.7)         44.1%
+Los tres: promedio                   +17.5% (+16.3 a +18.7)         43.4%
+Los tres: misma escala               +17.5% (+16.3 a +18.7)         43.3%
+LoRA semilla 0                       +18.4% (+17.2 a +19.7)         44.0%
+LoRA semilla 1                       +19.3% (+18.2 a +20.6)         46.2%
+
+LoRA menos cada opción barata, en puntos (IC 95%):
+  Embeddings                         semilla 0 +4.4 (+3.2 a +5.8) | semilla 1 +5.3 (+4.1 a +6.7)
+  Qwen sin afinar + regresión        semilla 0 +2.5 (+1.4 a +3.7) | semilla 1 +3.4 (+2.3 a +4.7)
+  Modelo chico afinado               semilla 0 +2.0 (+0.9 a +3.2) | semilla 1 +2.9 (+1.9 a +4.1)
+  Embeddings+Qwen: promedio          semilla 0 +1.6 (+0.6 a +2.8) | semilla 1 +2.6 (+1.5 a +3.7)
+  Embeddings+Qwen: misma escala      semilla 0 +1.6 (+0.6 a +2.7) | semilla 1 +2.5 (+1.5 a +3.7)
+  Chico+Qwen: promedio               semilla 0 +1.1 (+0.1 a +2.3) | semilla 1 +2.1 (+1.0 a +3.2)
+  Chico+Qwen: misma escala           semilla 0 +0.9 (-0.1 a +2.0) | semilla 1 +1.9 (+0.8 a +3.0)
+  Los tres: promedio                 semilla 0 +0.9 (-0.1 a +2.0) | semilla 1 +1.8 (+0.8 a +3.0)
+  Los tres: misma escala             semilla 0 +0.9 (-0.2 a +2.1) | semilla 1 +1.8 (+0.8 a +3.0)
+Mejor opción barata: Los tres: promedio
+Según la regla: NO se demuestra que el LoRA escoja mejor que todas las opciones baratas

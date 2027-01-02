@@ -1,0 +1,12 @@
+Examen: 4421 pares de 1881 pruebas (al azar = 50%)
+Embeddings (rival anterior)        74.5%
+Qwen sin entrenar + regresión      79.0%   (validación 77.5%; capa 24, C=0.0001)
+Modelo chico afinado               78.7%   (validación 77.4%; semilla 0, vuelta 1)
+LoRA semilla 0                     82.1%
+LoRA semilla 1                     82.4%
+Mejor rival según validación: Qwen sin entrenar + regresión
+LoRA semilla 0 menos Qwen sin entrenar + regresión: +3.1 puntos (IC 95%: +1.7 a +4.4)
+LoRA semilla 0 menos Modelo chico afinado: +3.3 puntos (IC 95%: +1.9 a +4.7)
+LoRA semilla 1 menos Qwen sin entrenar + regresión: +3.4 puntos (IC 95%: +2.0 a +4.7)
+LoRA semilla 1 menos Modelo chico afinado: +3.7 puntos (IC 95%: +2.4 a +5.0)
+Según la regla: la ventaja del LoRA SE SOSTIENE contra rivales más fuertes

@@ -1,0 +1,20 @@
+Comprobación (deben repetir lo de elegir.py):
+  Embeddings: mismo titular en 100.0% de los grupos
+  Qwen sin afinar + regresión: mismo titular en 100.0% de los grupos
+  Examen de pares con las mezclas: 79.2% y 79.7%
+
+2915 grupos de 2862 pruebas
+Quién escoge                         clics extra vs azar (IC 95%)   escoge el mejor
+Embeddings                           +14.0% (+12.7 a +15.2)         39.5%
+Qwen sin afinar + regresión          +15.9% (+14.6 a +17.1)         42.1%
+Mezcla: promedio de probabilidades   +16.8% (+15.6 a +18.0)         42.4%
+Mezcla: misma escala                 +16.8% (+15.6 a +18.0)         42.3%
+LoRA semilla 0                       +18.4% (+17.2 a +19.7)         44.0%
+LoRA semilla 1                       +19.3% (+18.2 a +20.6)         46.2%
+
+LoRA semilla 0 menos Mezcla: promedio de probabilidades: +1.6 puntos (IC 95%: +0.6 a +2.8)
+LoRA semilla 1 menos Mezcla: promedio de probabilidades: +2.6 puntos (IC 95%: +1.5 a +3.7)
+LoRA semilla 0 menos Mezcla: misma escala: +1.6 puntos (IC 95%: +0.6 a +2.7)
+LoRA semilla 1 menos Mezcla: misma escala: +2.5 puntos (IC 95%: +1.5 a +3.7)
+Mejor mezcla barata: Mezcla: misma escala
+Según la regla: el LoRA SÍ sigue valiendo la pena

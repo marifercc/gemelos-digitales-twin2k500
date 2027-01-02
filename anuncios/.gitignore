@@ -1,0 +1,7 @@
+datos/
+adaptador/
+avance.pt
+pares.csv
+probabilidades*.csv
+__pycache__/
+semilla1/registro_retoma_avisos.txt

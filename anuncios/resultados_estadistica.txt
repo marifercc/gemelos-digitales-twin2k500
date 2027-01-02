@@ -1,0 +1,6 @@
+Examen: 4421 pares de 1881 pruebas (al azar = 50%)
+Palabras (TF-IDF)                        68.9%
+Palabras (TF-IDF), todos los pares       69.9%
+Embeddings                               74.3%
+Embeddings, todos los pares              74.5%
+Mejor estadística según validación: Embeddings, todos los pares

@@ -1,0 +1,9 @@
+Examen: 4421 pares de 1881 pruebas (al azar = 50%)
+Palabras (TF-IDF)                        69.9%
+Embeddings                               74.5%
+Modelo sin LoRA                          55.8%
+LoRA                                     82.1%
+Mejor estadística según validación: Embeddings
+LoRA menos Embeddings: +7.6 puntos (IC 95%: +5.9 a +9.2)
+LoRA menos Modelo sin LoRA: +26.2 puntos (IC 95%: +24.2 a +28.2)
+Veredicto: SÍ, el LoRA le gana a la estadística

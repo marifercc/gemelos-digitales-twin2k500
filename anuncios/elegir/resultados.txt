@@ -1,0 +1,16 @@
+Comprobación sobre el examen de pares (antes: Embeddings 74.5%, Qwen + regresión 79.0%):
+  Embeddings: 74.5%
+  Qwen sin afinar + regresión: 79.0%
+  LoRA semilla 0: 82.1% en 4369 pares (antes 82.1% y 82.4%); diferencia media de probabilidad contra lo guardado 0.0006
+  LoRA semilla 1: 82.3% en 4369 pares (antes 82.1% y 82.4%); diferencia media de probabilidad contra lo guardado 0.0006
+
+2915 grupos de 2862 pruebas, de 2 a 9 titulares cada uno
+Quién escoge                     clics extra vs azar (IC 95%)      escoge el mejor
+Al azar                          +0.0%                            25.1%
+Embeddings                       +14.0% (+12.7 a +15.2)           39.5%
+Qwen sin afinar + regresión      +15.9% (+14.6 a +17.1)           42.1%
+LoRA semilla 0                   +18.4% (+17.2 a +19.7)           44.0%
+LoRA semilla 1                   +19.3% (+18.2 a +20.6)           46.2%
+LoRA semilla 0 menos Qwen sin afinar + regresión: +2.5 puntos de ganancia (IC 95%: +1.4 a +3.7)
+LoRA semilla 1 menos Qwen sin afinar + regresión: +3.4 puntos de ganancia (IC 95%: +2.3 a +4.7)
+Según la regla: el LoRA SÍ vale la pena para escoger
