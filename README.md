@@ -4,6 +4,8 @@ Un gemelo digital es un modelo de lenguaje que recibe el perfil de una persona e
 
 **Respuesta corta:** los gemelos publicados aciertan menos que responder siempre lo más común. Un modelo pequeño ajustado con LoRA sí aprovecha los datos personales, pero solo empata con una regresión que se entrena en segundos y sin GPU.
 
+**También en este proyecto:** [¿un LoRA escoge mejores titulares que modelos más baratos?](anuncios/) Con pruebas reales de Upworthy, el LoRA es el mejor modelo individual, pero no se demuestra que supere a una mezcla de modelos más baratos.
+
 ![Correlación de cada gemelo y de cada persona consigo misma, por tema](comparacion_gemelos.png)
 
 ## Resultados
